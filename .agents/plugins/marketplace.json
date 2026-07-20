@@ -1,0 +1,20 @@
+{
+  "name": "archctx-local",
+  "interface": {
+    "displayName": "Archctx Local"
+  },
+  "plugins": [
+    {
+      "name": "archctx",
+      "source": {
+        "source": "local",
+        "path": "./plugins/archctx"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

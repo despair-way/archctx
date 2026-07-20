@@ -1,0 +1,14 @@
+{
+  "name": "archctx-local",
+  "owner": {
+    "name": "Archctx"
+  },
+  "description": "Local marketplace for the Archctx plugin",
+  "plugins": [
+    {
+      "name": "archctx",
+      "source": "./plugins/archctx",
+      "description": "Graph-backed cross-repository context for coding agents"
+    }
+  ]
+}

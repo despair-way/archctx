@@ -1,0 +1,19 @@
+{
+  "name": "archctx",
+  "version": "0.1.0",
+  "description": "Graph-backed cross-repository capability discovery for coding agents",
+  "author": {
+    "name": "Archctx"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Archctx",
+    "shortDescription": "Find capabilities with required indexed-commit evidence references.",
+    "longDescription": "Index local services, save agent-derived capabilities with required evidence references, and resolve product requirements from another repository.",
+    "developerName": "Archctx",
+    "category": "Productivity",
+    "capabilities": ["skills", "mcp"],
+    "defaultPrompt": "Use Archctx to find graph-backed cross-repository context for this task."
+  },
+  "mcpServers": "./.mcp.json"
+}

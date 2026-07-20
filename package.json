@@ -1,0 +1,62 @@
+{
+  "name": "archctx",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Graph-backed cross-repository capability discovery for coding agents",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/despair-way/archctx.git"
+  },
+  "homepage": "https://github.com/despair-way/archctx#readme",
+  "bugs": {
+    "url": "https://github.com/despair-way/archctx/issues"
+  },
+  "keywords": [
+    "codebase intelligence",
+    "coding agents",
+    "developer tools",
+    "mcp",
+    "repository analysis"
+  ],
+  "type": "module",
+  "main": "./dist/core/runtime.js",
+  "exports": {
+    ".": "./dist/core/runtime.js",
+    "./mcp": "./dist/mcp/main.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "archctx": "./dist/cli/main.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && npm run build:plugin",
+    "build:plugin": "node scripts/build-plugin.mjs",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:unit": "vitest run --exclude tests/e2e/**",
+    "test:e2e": "ARCHCTX_RUN_GRAPH_E2E=1 vitest run tests/e2e/external-service-context.test.ts",
+    "verify": "npm run check && npm run test:unit && npm run build",
+    "verify:claude-transcript": "node scripts/verify-claude-transcript.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "commander": "15.0.0",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "26.1.1",
+    "codebase-memory-mcp": "0.9.0",
+    "esbuild": "0.25.6",
+    "tsx": "4.23.1",
+    "typescript": "7.0.2",
+    "vitest": "4.1.10"
+  }
+}

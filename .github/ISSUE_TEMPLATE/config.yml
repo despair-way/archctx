@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private security report
+    url: https://github.com/despair-way/archctx/security/advisories/new
+    about: Report vulnerabilities privately. Never paste secrets, private source, or sensitive paths into a public issue.

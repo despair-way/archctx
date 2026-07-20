@@ -1,0 +1,69 @@
+name: Bug report
+description: Report a reproducible Archctx defect without exposing private data.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Provide a sanitized, minimal reproduction. Do not paste secrets, credentials, private source, proprietary paths, or unsanitized logs. Security vulnerabilities belong in the private reporting channel linked below, not in a public issue.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Public-report checks
+      options:
+        - label: I removed secrets, private source, proprietary identifiers, and personal filesystem paths.
+          required: true
+        - label: This is not a security vulnerability.
+          required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What happened, and which Archctx command, Skill, or MCP tool was involved?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Sanitized minimal reproduction
+      description: List the smallest safe steps, fixture, and command needed to reproduce the behavior.
+      placeholder: |
+        1. Create a temporary Git repository with ...
+        2. Run ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include only sanitized error codes or output needed to understand the failure.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include Archctx version/commit, OS, architecture, Node.js version, host/version, installation mode, and codebase-memory-mcp version.
+      placeholder: |
+        Archctx: 0.1.0
+        OS / architecture:
+        Node.js:
+        Host and version: Codex or Claude Code
+        Installation: local marketplace or --plugin-dir
+        codebase-memory-mcp:
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional sanitized context
+      description: Add a minimal public fixture or redacted logs only if they are necessary.

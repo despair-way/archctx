@@ -1,0 +1,40 @@
+{
+  "positivePrompts": [
+    "Archctx 帮我查找择校调剂用户体系需要对接哪些接口",
+    "请使用 Archctx 查询已索引服务中的权限校验入口",
+    "Use Archctx to find an existing notification capability"
+  ],
+  "negativePrompts": [
+    "未来我想在这个前端项目中接入用户体系，我该对接哪些接口",
+    "只检查当前项目的登录组件"
+  ],
+  "descriptionTerms": [
+    "Archctx",
+    "indexed repositories",
+    "interfaces",
+    "cross-repository"
+  ],
+  "requiredTools": [
+    "resolve_requirement",
+    "get_context_pack",
+    "trace_evidence"
+  ],
+  "requiredRules": [
+    "first repository-discovery tool",
+    "parent or sibling repositories",
+    "do not fall back",
+    "original task",
+    "context compression",
+    "Graph candidates may be empty",
+    "does not dereference",
+    "verify relevant source"
+  ],
+  "activationKeyword": "Archctx",
+  "orderedTools": [
+    "resolve_requirement",
+    "get_context_pack"
+  ],
+  "requiredLiterals": [
+    "$ARGUMENTS"
+  ]
+}

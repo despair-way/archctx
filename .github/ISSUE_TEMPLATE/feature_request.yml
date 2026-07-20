@@ -1,0 +1,59 @@
+name: Feature request
+description: Propose a focused improvement with its compatibility and security boundaries.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the user problem with a sanitized example. Do not paste secrets, credentials, private source, proprietary paths, or unsanitized logs. Report security vulnerabilities through the private channel linked from the issue chooser.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Public-request checks
+      options:
+        - label: I removed secrets, private source, proprietary identifiers, and personal filesystem paths.
+          required: true
+        - label: This request is focused on one user problem.
+          required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What cannot be done today, and who encounters the problem?
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Sanitized example workflow
+      description: Provide a minimal reproduction of the need using public or synthetic repository names and data.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: Describe observable behavior, not only an implementation choice.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Relevant environment and compatibility
+      description: Include host, OS, Node.js, Graph backend, or plugin installation details when they affect the proposal.
+      placeholder: |
+        Host and version:
+        OS / architecture:
+        Node.js:
+        codebase-memory-mcp:
+    validations:
+      required: true
+  - type: textarea
+    id: boundaries
+    attributes:
+      label: Security, privacy, and compatibility considerations
+      description: Note filesystem access, local data, public interfaces, migration, or backward-compatibility effects.
+    validations:
+      required: true

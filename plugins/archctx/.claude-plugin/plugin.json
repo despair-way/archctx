@@ -1,0 +1,18 @@
+{
+  "name": "archctx",
+  "version": "0.1.0",
+  "description": "Graph-backed cross-repository capability discovery for coding agents",
+  "author": {
+    "name": "Archctx"
+  },
+  "mcpServers": {
+    "archctx": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp/archctx.mjs"],
+      "cwd": "${CLAUDE_PLUGIN_ROOT}",
+      "env": {
+        "ARCHCTX_HOME": "${CLAUDE_PLUGIN_DATA}"
+      }
+    }
+  }
+}

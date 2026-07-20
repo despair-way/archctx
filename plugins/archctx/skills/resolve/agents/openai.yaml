@@ -1,0 +1,4 @@
+interface:
+  display_name: "Archctx Resolve"
+  short_description: "Resolve explicitly requested cross-repository context"
+  default_prompt: "Use Archctx to query indexed repositories and load a Graph-backed context pack."

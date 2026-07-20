@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+.archctx/
+.codebase-memory/
+.code-review-graph/
+.idea/
+*.log
+*.tgz

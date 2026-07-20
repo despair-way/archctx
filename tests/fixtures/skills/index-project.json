@@ -1,0 +1,23 @@
+{
+  "positivePrompts": [
+    "为当前项目建立 Archctx 知识资产",
+    "索引这个服务并梳理业务能力",
+    "Index this repository and build graph-backed capability assets"
+  ],
+  "negativePrompts": [
+    "只解释这段代码，不建立知识资产",
+    "What time is it?"
+  ],
+  "descriptionTerms": ["index", "索引", "知识资产", "capability"],
+  "requiredTools": ["index_repository", "get_project_snapshot", "save_capability_profile"],
+  "requiredRules": [
+    "agent-derived",
+    "indexed commit",
+    "Do not request an API key",
+    "supporting evidence",
+    "exact project directory",
+    "Do not retry",
+    "required indexed-commit evidence references",
+    "does not verify that referenced files, symbols, or relations exist"
+  ]
+}

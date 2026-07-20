@@ -1,0 +1,4 @@
+interface:
+  display_name: "Archctx Index Project"
+  short_description: "Build graph-backed project knowledge assets"
+  default_prompt: "Index the current repository and save agent-derived capabilities with required indexed-commit evidence references."
