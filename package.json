@@ -47,7 +47,7 @@
     "verify:claude-transcript": "node scripts/verify-claude-transcript.mjs"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.29.0",
+    "@modelcontextprotocol/sdk": "1.30.0",
     "commander": "15.0.0",
     "zod": "4.4.3"
   },
